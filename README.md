@@ -2,6 +2,8 @@
 
 I’m an independent developer building and operating a trading system on Solana. I write the execution engine in Rust and use Python and JavaScript for monitoring, replay, and a browser-based control panel.
 
+This project has been developed and operated privately. I recently created this public repository to share an overview of my engineering work while keeping the proprietary implementation confidential.
+
 One question drives much of my work. **When a transaction misses its intended slot, where did the time go?** I record local scheduling, transport activity, provider responses, and on-chain outcomes separately so I can follow an attempt across those stages.
 
 ## How I trace a trade
